@@ -75,6 +75,8 @@ What I like: learning, clean code, building useful features and teamwork.
 ---
 
 ## ⭐ Featured Projects
+- **Chat'fé** — Modular dialogue generation system developed during a 3-month internship using C# and Godot, featuring tag-based scenario assembly and procedural dialogue generation ([Play the game](https://bobteam.itch.io/chatfe))
 - **Twisk** — Simulation application for modeling and visualizing client flows in a graphical world, developed as a university project using Java, JavaFX and C ([Repository](https://github.com/NicolasRes/Twisk))
 - **Othello** — Game centered around various AIs developed as a university project ([Repository](https://github.com/NicolasRes/Othello_AI))
 - **SpaceBattle** — Old classic arcade-style game inspired of Space Invaders developed as a university project ([Repository](https://github.com/NicolasRes/SpaceInvaders))
+- **Dating App** — Web-based dating application developed as a team university project using PHP and Symfony, featuring user authentication, matching, reporting and moderation systems (Repository)
