@@ -1,10 +1,12 @@
 ## Hi 👋, I'm Nicolas RESENDE
-A passionate programming student
+A Computer Science graduate passionate about software development
 
-🌱 I’m learning programming in general at university while also working on my own on projects
+🌱 I enjoy exploring different technologies, solving problems and working on personal and university projects.
 
-📍 Faculty of Science and Technology (Vandoeuvre-lès-Nancy)  
-📫 Contact: **resende.nicolas0@gmail.com**
+📍 Faculty of Science and Technology (Vandœuvre-lès-Nancy)
+🎓 Bachelor's Degree in Computer Science (2023–2026)
+💼 Completed a 3-month internship in C# and Godot (April–June 2026)
+📫 Contact: resende.nicolas0@gmail.com
 
 ## 🌐 Connect with me
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nicolas-resende-4a4311357/)
@@ -12,18 +14,19 @@ A passionate programming student
 ---
 
 ## 🎯 Current Goals
-- Deepen my understanding of **Object-Oriented Programming** (design, SOLID basics, clean code)
-- Develop solid **C++** skills (memory management, OOP patterns)
-- Explore **Unreal Engine** (gameplay programming & C++ integration)
+- Deepen my understanding of **Object-Oriented Programming** (design, SOLID principles, clean code).
+- Join an **IT consulting company (ESN)** to gain professional experience, contribute to diverse projects and grow as a developer.
+- Find a **stable, long-term position** where I can develop my skills, take on responsibilities and contribute to a team.
 
 ---
 
-## 🔎 Internship
-**I’m looking for:** an internship in programming (open to various opportunities)
+## 💼 Looking for Opportunities
 
-**I’m comfortable with:** C, Java, Web basics (HTML/CSS), SQL fundamentals
+I'm looking for: a job opportunity in software development (open to various programming fields).
 
-**What I like:** learning, clean code, building useful features and teamwork
+I have experience with: C, C#, Java, Python, PHP, SQL and web development basics.
+
+What I like: learning, clean code, building useful features and teamwork.
 
 ---
 
